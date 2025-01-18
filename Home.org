@@ -3,12 +3,15 @@
 ** Purpose
    + This tcl/tk script creates an easy way to manipulate files using open source command line utilities.
    + Uses command line apps such as ghostscript, imagemagick, poppler, and potrace.
-   + Allows the use of command line apps by using file dialog boxes to select files.
+   + Allows the easy use of command line apps by using file dialog boxes to select the input files.
+     - Allows for a faster work flow by not having to cd around in a shell or to escape spaces or strange characters in the path to the file.
+     - Allows easier workflow in working with files over your local network.
    + Used in creating or converting Pdf's/ps files that need checked or manipulated.
-   + Correction a pdf's that needs a spot color instead of rgb color model by extraction parts to move into another design program.
+   + Helps in correction a pdf that needs a spot color instead of rgb color model by extraction parts of the artwork to move into another design program.
    + Creating separated images including spot and creating a cmyk tiff file to check or use for quality and print issues.
    + Helps in creating letterpress or offset plates pdf's will need to be converted to a press ready.
-   + Our most used action after separating a pdf into 1200 dpi images is to using 'open image and swell Edges create tiff...' 
+   + Our most used action after separating a pdf into 1200 dpi images is to use menu item 'open image and swell Edges create tiff...' 
      - This lets us swell type from a pdf (especially invitations) when the type fonts where stroked to thin.
-     - Lets us create line art from a pdf to be used in letterpress printing and offset printing especially.
+     - Lets one create line art from a pdf to be used in letterpress printing or offset printing.
+     - Allows creation of outline fonts in pdf's; easy as selecting the file and the result being a new pdf file with all fonts outlined. 
      
