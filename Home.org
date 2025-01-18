@@ -14,6 +14,6 @@
      - This lets us swell type from the .tiff images (especially on invitations) when the type fonts where stroked to thin.
      - Afterward we can convert .tiff to pdf, or use potrace to create a vector, or put the .tiff image in desktop publishing program.
      - If the tiff needs to be line art we use menu item 'Open Image and Create mono Bitmap create tiff...'
-   + Lets one create line art from a pdf to be used in letterpress printing or offset printing.
-   + Allows creation of PDF with all fonts outlined. Easy as selecting the file and the result being a new pdf file with all fonts outlined. 'Open PDF and Create Vector PDF...'
+   + Create line art from a pdf to be used in letterpress printing or offset printing.
+   + Creation of PDF with all fonts outlined. Easy as selecting the file and the result being a new pdf file with all fonts outlined. 'Open PDF and Create Vector PDF...'
      
