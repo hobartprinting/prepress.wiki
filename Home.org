@@ -12,11 +12,11 @@
    + Helps in creating letterpress or offset plates pdf's will need to be converted to a press ready.
    + Our most used action after separating a pdf into 1200 dpi .tiff images; then use menu item 'open image and swell Edges create tiff...' 
      - This lets us swell type from the .tiff images (especially on invitations) when the type fonts where stroked to thin.
-       Afterward we can convert .tiff to pdf, or use potrace to create a vector, or put the .tiff image in desktop publishing program.
-       If the tiff needs to be line art we use menu item 'Open Image and Create mono Bitmap create tiff...'
-       Publishing we use InDesign, Affinity Publisher, and Scribus.
-       Images manipulations we use Photoshop, GIMP, and Affinity Photo.
-       Vector manipulations we use Illustrator and Affinity Design.
+     - Afterward we can convert .tiff to pdf, or use potrace to create a vector, or put the .tiff image in desktop publishing program.
+     - If the tiff needs to be line art we use menu item 'Open Image and Create mono Bitmap create tiff...'
+     - Publishing we use InDesign, Affinity Publisher, and Scribus.
+     - Images manipulations we use Photoshop, GIMP, and Affinity Photo.
+     - Vector manipulations we use Illustrator and Affinity Design.
    + Lets one create line art from a pdf to be used in letterpress printing or offset printing.
    + Allows creation of PDF with all fonts outlined. Easy as selecting the file and the result being a new pdf file with all fonts outlined. 'Open PDF and Create Vector PDF...'
      
