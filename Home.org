@@ -17,6 +17,6 @@
        Publishing we use InDesign, Affinity Publisher, and Scribus.
        Images manipulations we use Photoshop, GIMP, and Affinity Photo.
        Vector manipulations we use Illustrator and Affinity Design.
-     - Lets one create line art from a pdf to be used in letterpress printing or offset printing.
-     - Allows creation of PDF with all fonts outlined. Easy as selecting the file and the result being a new pdf file with all fonts outlined. 'Open PDF and Create Vector PDF...'
+   + Lets one create line art from a pdf to be used in letterpress printing or offset printing.
+   + Allows creation of PDF with all fonts outlined. Easy as selecting the file and the result being a new pdf file with all fonts outlined. 'Open PDF and Create Vector PDF...'
      
