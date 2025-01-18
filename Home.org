@@ -7,7 +7,7 @@
      - Allows for a faster work flow by not having to cd around in a shell or to escape spaces or strange characters in the path to the file.
      - Allows easier workflow in working with files over your local network.
    + Used in creating or converting Pdf's/ps files that need checked or manipulated.
-   + Helps in correction a pdf that needs a spot color instead of rgb color model by extraction parts of the artwork to move into another design program.
+   + Helps in correcting a pdf such as one that needs a spot color instead of a rgb color model; by extraction parts of the artwork in the pdf to move into another design program.
    + Creating separated images including spot and creating a cmyk tiff file to check or use for quality and print issues.
    + Helps in creating letterpress or offset plates pdf's will need to be converted to a press ready.
    + Our most used action after separating a pdf into 1200 dpi images is to use menu item 'open image and swell Edges create tiff...' 
