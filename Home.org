@@ -1,6 +1,14 @@
 * Welcome to PrePressActions
 
 ** Purpose
-   + This tcl/tk script creates an easy way to manipulate files that can be used for printing.
-   + Many times clients will send pdf's they need printed in which the files need checked and sometimes manipulated.
-   + Creating letterpress or offset plates pdf's will need to be press ready.
+   + This tcl/tk script creates an easy way to manipulate files using open source command line utilities.
+   + Uses command line apps such as ghostscript, imagemagick, poppler, and potrace.
+   + Allows the use of command line apps by using file dialog boxes to select files.
+   + Used in creating or converting Pdf's/ps files that need checked or manipulated.
+   + Correction a pdf's that needs a spot color instead of rgb color model by extraction parts to move into another design program.
+   + Creating separated images including spot and creating a cmyk tiff file to check or use for quality and print issues.
+   + Helps in creating letterpress or offset plates pdf's will need to be converted to a press ready.
+   + Our most used action after separating a pdf into 1200 dpi images is to using 'open image and swell Edges create tiff...' 
+     - This lets us swell type from a pdf (especially invitations) when the type fonts where stroked to thin.
+     - Lets us create line art from a pdf to be used in letterpress printing and offset printing especially.
+     
